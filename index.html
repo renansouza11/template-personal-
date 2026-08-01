@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strive | Personal Fitness & Performance Coaching</title>
+  <meta name="description" content="Transform your body and performance with Rachel Stone. Custom 1-on-1 fitness coaching, personalized nutrition, and sustainable results.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#FF5722"/>
+          </svg>
+        </span>
+        <span class="logo-text">strive</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#method" class="nav-link">Method</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#results" class="nav-link">Results</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary">Book Call</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-inner">
+      <div class="mobile-menu-header">
+        <span class="logo-text">strive</span>
+        <button class="mobile-close" id="mobile-close"><i data-lucide="x"></i></button>
+      </div>
+      <nav class="mobile-nav-links">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#services" class="mobile-link">Services</a>
+        <a href="#method" class="mobile-link">Method</a>
+        <a href="#pricing" class="mobile-link">Pricing</a>
+        <a href="#results" class="mobile-link">Results</a>
+        <a href="#faq" class="mobile-link">FAQ</a>
+        <a href="#contact" class="btn btn-primary btn-block">Book Call</a>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-wrapper">
+        <img src="/images/hero.jpg" alt="Fitness Training" class="hero-bg-img">
+        <div class="hero-overlay"></div>
+      </div>
+      
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="badge badge-orange fade-up">
+            <span class="badge-dot"></span>
+            <span>1-ON-1 & ONLINE COACHING</span>
+          </div>
+
+          <h1 class="hero-title fade-up delay-1">
+            Your best self isn't in the past; it's in front of you
+          </h1>
+
+          <div class="hero-cta-box fade-up delay-2">
+            <div class="hero-stat-card">
+              <div class="hero-stat-header">
+                <span class="hero-stat-number">5.0</span>
+                <div class="stars">
+                  <i data-lucide="star" class="star-icon"></i>
+                  <i data-lucide="star" class="star-icon"></i>
+                  <i data-lucide="star" class="star-icon"></i>
+                  <i data-lucide="star" class="star-icon"></i>
+                  <i data-lucide="star" class="star-icon"></i>
+                </div>
+              </div>
+              <p class="hero-stat-text">240+ transformed clients worldwide</p>
+              <a href="#contact" class="hero-cta-btn">
+                <span>Start Your Transformation</span>
+                <span class="arrow-box"><i data-lucide="arrow-right"></i></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS COUNTER BAR -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item fade-up">
+            <h2 class="stat-number" data-target="240" data-prefix="+">+0</h2>
+            <p class="stat-label">Active Clients</p>
+            <span class="stat-sub">Personalized 1-on-1 fitness transformation stories</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item fade-up delay-1">
+            <h2 class="stat-number" data-target="96" data-suffix="%">0%</h2>
+            <p class="stat-label">Retention Rate</p>
+            <span class="stat-sub">Clients sticking with their long-term fitness routine</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item fade-up delay-2">
+            <h2 class="stat-number" data-target="7">0</h2>
+            <p class="stat-label">Years Experience</p>
+            <span class="stat-sub">Certified master trainer & nutrition specialist</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item fade-up delay-3">
+            <h2 class="stat-number" data-target="5000" data-suffix="k" data-divisor="1000">0k</h2>
+            <p class="stat-label">Workouts Guided</p>
+            <span class="stat-sub">Custom training sessions delivered globally</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED TESTIMONIAL QUOTE -->
+    <section class="quote-section">
+      <div class="container container-narrow">
+        <div class="quote-card fade-up">
+          <div class="stars-row">
+            ★★★★★
+          </div>
+          <blockquote class="quote-text">
+            “Two kids later, I never thought I’d feel this strong again. Rachel Stone helped me find my strength, and my confidence.”
+          </blockquote>
+          <div class="quote-author">
+            <img src="/images/coach.jpg" alt="Sarah Jenkins" class="author-avatar">
+            <div class="author-info">
+              <span class="author-name">Sarah Jenkins</span>
+              <span class="author-role">Mother of two, NYC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION (MEET YOUR COACH) -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image-col fade-up">
+            <div class="about-image-card">
+              <img src="/images/coach.jpg" alt="Rachel Stone - Head Coach">
+              <div class="about-image-badge">
+                <i data-lucide="shield-check"></i>
+                <span>Master Certified Coach</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content-col fade-up delay-1">
+            <span class="section-tag">MEET YOUR COACH</span>
+            <h2 class="section-title">Hello, I'm Rachel Stone</h2>
+            <p class="about-lead">
+              As a NASM-Certified Master Personal Trainer and Sports Nutrition Specialist, I help high-performing professionals rebuild their energy, physique, and confidence.
+            </p>
+            <p class="about-desc">
+              My philosophy centers around evidence-based strength training, bio-individual nutrition, and sustainable daily habits — no restrictive starvation diets or endless mind-numbing cardio.
+            </p>
+
+            <div class="about-badges-grid">
+              <div class="badge-card">
+                <div class="badge-icon"><i data-lucide="award"></i></div>
+                <div>
+                  <h4>NASM CPT</h4>
+                  <p>Certified Personal Trainer</p>
+                </div>
+              </div>
+              <div class="badge-card">
+                <div class="badge-icon"><i data-lucide="apple"></i></div>
+                <div>
+                  <h4>Precision Nutrition</h4>
+                  <p>Level 2 Certified Specialist</p>
+                </div>
+              </div>
+              <div class="badge-card">
+                <div class="badge-icon"><i data-lucide="zap"></i></div>
+                <div>
+                  <h4>10+ Yrs Exp</h4>
+                  <p>1,000+ Body Recompositions</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOGO MARQUEE / BRANDS -->
+    <section class="brand-ticker-section">
+      <div class="ticker-track">
+        <div class="ticker-content">
+          <span>GYMSHARK</span>
+          <span>NIKE</span>
+          <span>ADIDAS</span>
+          <span>PUMA</span>
+          <span>UNDER ARMOUR</span>
+          <span>EQUINOX</span>
+          <span>REEBOK</span>
+          <span>LULULEMON</span>
+          <span>GYMSHARK</span>
+          <span>NIKE</span>
+          <span>ADIDAS</span>
+          <span>PUMA</span>
+          <span>UNDER ARMOUR</span>
+          <span>EQUINOX</span>
+          <span>REEBOK</span>
+          <span>LULULEMON</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION (DARK BG) -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="services-grid">
+          <div class="services-left fade-up">
+            <span class="section-tag tag-dark">SERVICES</span>
+            <h2 class="section-title text-white">Tailor your support to fit your life</h2>
+            <p class="services-desc">
+              Whether you need hands-on local 1-on-1 training in NYC or full remote accountability anywhere in the world, we design a customized regimen tailored to your schedule.
+            </p>
+            <a href="#contact" class="btn btn-primary btn-icon">
+              <span>Explore Programs</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="services-right">
+            <div class="services-cards-grid">
+              <div class="service-card service-card-dark fade-up">
+                <div class="service-card-header">
+                  <span class="service-location-badge">NYC</span>
+                  <div class="service-icon"><i data-lucide="map-pin"></i></div>
+                </div>
+                <h3>1-on-1 Personal Training</h3>
+                <p>Private high-energy coaching sessions in Manhattan & Brooklyn studios with exact form corrections.</p>
+              </div>
+
+              <div class="service-card service-card-dark fade-up delay-1">
+                <div class="service-card-header">
+                  <span class="service-location-badge">GLOBAL</span>
+                  <div class="service-icon"><i data-lucide="globe"></i></div>
+                </div>
+                <h3>Online Fitness Coaching</h3>
+                <p>Full app-guided workouts, weekly video check-ins, form reviews, and constant chat accountability.</p>
+              </div>
+
+              <div class="service-card service-card-dark fade-up delay-2">
+                <div class="service-card-header">
+                  <span class="service-location-badge">CUSTOM</span>
+                  <div class="service-icon"><i data-lucide="utensils"></i></div>
+                </div>
+                <h3>Nutrition & Meal Design</h3>
+                <p>Calorie & macronutrient blueprints, grocery guides, and flexible eating strategies built for your lifestyle.</p>
+              </div>
+
+              <div class="service-card service-card-image fade-up delay-3">
+                <img src="/images/service.jpg" alt="Personal Training Session">
+                <div class="service-image-overlay">
+                  <span>Customized Performance Plans</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- METHOD / ROUTE SECTION -->
+    <section class="method-section" id="method">
+      <div class="container">
+        <div class="method-grid">
+          <div class="method-left fade-up">
+            <span class="section-tag">OUR METHOD</span>
+            <h2 class="section-title">Your route to sustainable results</h2>
+            <p class="method-desc">
+              We eliminate guesswork with a proven 5-stage blueprint designed for long-term health, strength, and physique transformation.
+            </p>
+            <a href="#contact" class="btn btn-primary btn-icon mb-4">
+              <span>Get Started</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+
+            <div class="method-image-box">
+              <img src="/images/workout.jpg" alt="Athletic training stretch pose">
+            </div>
+          </div>
+
+          <div class="method-right fade-up delay-1">
+            <div class="step-accordion">
+              <div class="step-item active">
+                <div class="step-header">
+                  <span class="step-num">01</span>
+                  <h3 class="step-title">Discovery & Goal Assessment</h3>
+                  <button class="step-toggle" aria-label="Toggle Step"><i data-lucide="chevron-down"></i></button>
+                </div>
+                <div class="step-body">
+                  <p>We analyze your current fitness level, posture, lifestyle demands, and metabolic history to establish clear quantitative milestones.</p>
+                </div>
+              </div>
+
+              <div class="step-item">
+                <div class="step-header">
+                  <span class="step-num">02</span>
+                  <h3 class="step-title">Custom Program Design</h3>
+                  <button class="step-toggle" aria-label="Toggle Step"><i data-lucide="chevron-down"></i></button>
+                </div>
+                <div class="step-body">
+                  <p>A tailored training split engineered specifically for your body type, schedule, and equipment availability (gym or home).</p>
+                </div>
+              </div>
+
+              <div class="step-item">
+                <div class="step-header">
+                  <span class="step-num">03</span>
+                  <h3 class="step-title">Nutritional Calibration</h3>
+                  <button class="step-toggle" aria-label="Toggle Step"><i data-lucide="chevron-down"></i></button>
+                </div>
+                <div class="step-body">
+                  <p>Flexible macro plans and habit building that let you enjoy social dining while burning fat and building lean muscle tissue.</p>
+                </div>
+              </div>
+
+              <div class="step-item">
+                <div class="step-header">
+                  <span class="step-num">04</span>
+                  <h3 class="step-title">Seamless Life Integration</h3>
+                  <button class="step-toggle" aria-label="Toggle Step"><i data-lucide="chevron-down"></i></button>
+                </div>
+                <div class="step-body">
+                  <p>Continuous adjustments to fit travel, work events, or stress peaks, ensuring you never fall off track or feel overwhelmed.</p>
+                </div>
+              </div>
+
+              <div class="step-item">
+                <div class="step-header">
+                  <span class="step-num">05</span>
+                  <h3 class="step-title">Sustainable Outcomes</h3>
+                  <button class="step-toggle" aria-label="Toggle Step"><i data-lucide="chevron-down"></i></button>
+                </div>
+                <div class="step-body">
+                  <p>You achieve lasting physique recomposition, improved metabolic rate, high daily vitality, and total workout autonomy.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING / FEATURED PROGRAMS SECTION -->
+    <section class="pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-header text-center fade-up">
+          <span class="section-tag">PRICING</span>
+          <h2 class="section-title">Featured Programs</h2>
+          <p class="section-subtitle">Select the level of coaching and personal accountability that fits your goals.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Plan 1 -->
+          <div class="pricing-card fade-up">
+            <div class="pricing-header">
+              <span class="plan-type">ONLINE COACHING</span>
+              <div class="plan-price">
+                <span class="price-amount">$199</span>
+                <span class="price-period">/ month</span>
+              </div>
+              <p class="plan-desc">Perfect for self-motivated individuals needing structured programming and accountability.</p>
+            </div>
+            <hr class="pricing-divider">
+            <ul class="pricing-features">
+              <li><i data-lucide="check" class="check-icon"></i> Custom workout app programming</li>
+              <li><i data-lucide="check" class="check-icon"></i> Weekly video check-ins & feedback</li>
+              <li><i data-lucide="check" class="check-icon"></i> Tailored meal & macro guidelines</li>
+              <li><i data-lucide="check" class="check-icon"></i> Direct chat support (Mon–Fri)</li>
+            </ul>
+            <div class="pricing-footer">
+              <a href="#contact" class="btn btn-outline btn-block">
+                <span>Join Program</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Plan 2 (FEATURED ORANGE) -->
+          <div class="pricing-card pricing-card-featured fade-up delay-1">
+            <div class="featured-badge">MOST POPULAR</div>
+            <div class="pricing-header">
+              <span class="plan-type text-white">HYBRID TRAINING</span>
+              <div class="plan-price">
+                <span class="price-amount text-white">$399</span>
+                <span class="price-period text-white-70">/ month</span>
+              </div>
+              <p class="plan-desc text-white-80">The ultimate combination of digital tracking + in-person live coaching sessions.</p>
+            </div>
+            <hr class="pricing-divider light">
+            <ul class="pricing-features text-white">
+              <li><i data-lucide="check" class="check-icon white"></i> Everything in Online Coaching</li>
+              <li><i data-lucide="check" class="check-icon white"></i> 2x Monthly 1-on-1 private sessions</li>
+              <li><i data-lucide="check" class="check-icon white"></i> In-depth biomechanics & form review</li>
+              <li><i data-lucide="check" class="check-icon white"></i> Priority 24/7 direct coach chat</li>
+              <li><i data-lucide="check" class="check-icon white"></i> Supplement & sleep protocol</li>
+            </ul>
+            <div class="pricing-footer">
+              <a href="#contact" class="btn btn-light btn-block">
+                <span>Get Started Now</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Plan 3 -->
+          <div class="pricing-card fade-up delay-2">
+            <div class="pricing-header">
+              <span class="plan-type">1-ON-1 VIP COACHING</span>
+              <div class="plan-price">
+                <span class="price-amount">$599</span>
+                <span class="price-period">/ month</span>
+              </div>
+              <p class="plan-desc">Complete concierge fitness experience with total hands-on local coaching.</p>
+            </div>
+            <hr class="pricing-divider">
+            <ul class="pricing-features">
+              <li><i data-lucide="check" class="check-icon"></i> 3x Weekly private NYC studio training</li>
+              <li><i data-lucide="check" class="check-icon"></i> Full customized meal prep guidance</li>
+              <li><i data-lucide="check" class="check-icon"></i> Monthly body composition scans</li>
+              <li><i data-lucide="check" class="check-icon"></i> Direct coach phone & text access</li>
+            </ul>
+            <div class="pricing-footer">
+              <a href="#contact" class="btn btn-outline btn-block">
+                <span>Join Program</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTS / TRANSFORMATION SECTION -->
+    <section class="results-section" id="results">
+      <div class="container">
+        <div class="results-grid">
+          <div class="results-left fade-up">
+            <span class="section-tag">RESULTS</span>
+            <h2 class="section-title">Progress That Shows</h2>
+            <p class="results-desc">
+              Real body recompositions and strength gains verified by actual client data over 12–16 week cycles.
+            </p>
+
+            <div class="testimonial-card-small">
+              <div class="author-row">
+                <img src="/images/coach.jpg" alt="Marcus Vance" class="author-img-small">
+                <div>
+                  <h4 class="author-name-small">Marcus Vance</h4>
+                  <p class="author-sub-small">16-Week Body Recomp</p>
+                </div>
+              </div>
+              <div class="stars-row small">★★★★★</div>
+              <p class="testimonial-text-small">
+                “I lost 24 lbs while adding significant muscle definition. The weekly feedback and video form checks made all the difference.”
+              </p>
+            </div>
+          </div>
+
+          <div class="results-right fade-up delay-1">
+            <div class="before-after-container" id="beforeAfterSlider">
+              <div class="ba-image ba-after">
+                <img src="/images/progress.jpg" alt="Transformation Result">
+                <span class="ba-label label-after">AFTER (16 WEEKS)</span>
+              </div>
+              <div class="ba-image ba-before" id="baBefore">
+                <img src="/images/progress.jpg" alt="Transformation Baseline" class="grayscale-img">
+                <span class="ba-label label-before">BEFORE</span>
+              </div>
+              <div class="ba-slider-handle" id="baHandle">
+                <div class="ba-handle-line"></div>
+                <div class="ba-handle-button">
+                  <i data-lucide="chevrons-left-right"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="faq-grid">
+          <div class="faq-left fade-up">
+            <span class="section-tag">FAQ</span>
+            <h2 class="section-title">Your Questions, Answered</h2>
+            <p class="faq-desc">
+              Have questions before taking the leap? Here are answers to the most common queries from prospective clients.
+            </p>
+            <a href="#contact" class="btn btn-primary btn-icon">
+              <span>Ask A Question</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="faq-right fade-up delay-1">
+            <div class="faq-accordion">
+              <div class="faq-item">
+                <button class="faq-question">
+                  <span>How does online fitness coaching work?</span>
+                  <i data-lucide="chevron-down" class="faq-icon"></i>
+                </button>
+                <div class="faq-answer">
+                  <p>You receive custom workouts via our dedicated app with full video demonstrations, log your weights, and upload form videos. We perform weekly video check-ins to calibrate your programming and diet.</p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question">
+                  <span>Do I need a commercial gym membership?</span>
+                  <i data-lucide="chevron-down" class="faq-icon"></i>
+                </button>
+                <div class="faq-answer">
+                  <p>Not necessarily! Programs can be built for commercial gyms, home setups with dumbbells/bands, or minimal equipment depending on what you have access to.</p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question">
+                  <span>How soon will I start seeing measurable results?</span>
+                  <i data-lucide="chevron-down" class="faq-icon"></i>
+                </button>
+                <div class="faq-answer">
+                  <p>Most clients notice significant improvements in energy, sleep quality, and strength within the first 14 days. Visual body recomposition typically becomes distinct by weeks 4 to 6.</p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question">
+                  <span>What if I have past injuries or joint issues?</span>
+                  <i data-lucide="chevron-down" class="faq-icon"></i>
+                </button>
+                <div class="faq-answer">
+                  <p>All programs begin with a movement assessment. Exercises are carefully chosen to accommodate past injuries while actively strengthening surrounding stabilizer muscles.</p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question">
+                  <span>Is nutrition guidance included in the programs?</span>
+                  <i data-lucide="chevron-down" class="faq-icon"></i>
+                </button>
+                <div class="faq-answer">
+                  <p>Yes, all programs include personalized calorie and macronutrient recommendations along with flexible eating guidelines so you never feel restricted.</p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question">
+                  <span>Can I pause or cancel my plan at any time?</span>
+                  <i data-lucide="chevron-down" class="faq-icon"></i>
+                </button>
+                <div class="faq-answer">
+                  <p>Yes, we operate on a month-to-month basis with no long-term contracts. You can pause or cancel your subscription at any time with 7 days notice.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / CTA SECTION -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-header fade-up">
+          <span class="section-tag">GET IN TOUCH</span>
+          <h2 class="section-title">Let's craft your customized program</h2>
+          <p class="section-subtitle">Fill out the form below and Coach Rachel will get back to you within 24 hours to schedule your strategy call.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info fade-up">
+            <div class="info-card">
+              <div class="info-icon"><i data-lucide="mail"></i></div>
+              <div class="info-text">
+                <span class="info-label">Email Us</span>
+                <a href="mailto:rachel@strivefit.com" class="info-val">rachel@strivefit.com</a>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon"><i data-lucide="phone"></i></div>
+              <div class="info-text">
+                <span class="info-label">Call / WhatsApp</span>
+                <a href="tel:+15552345678" class="info-val">+1 (555) 234-5678</a>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon"><i data-lucide="map-pin"></i></div>
+              <div class="info-text">
+                <span class="info-label">NYC Studio</span>
+                <span class="info-val">Studio 4B, SoHo, New York, NY</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper fade-up delay-1">
+            <form class="contact-form" id="contactForm">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" required placeholder="e.g. Sarah Jenkins">
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required placeholder="sarah@example.com">
+              </div>
+
+              <div class="form-group">
+                <label for="program">Interested Program</label>
+                <select id="program" required>
+                  <option value="" disabled selected>Select a coaching tier</option>
+                  <option value="online">Online Coaching ($199/mo)</option>
+                  <option value="hybrid">Hybrid Training ($399/mo)</option>
+                  <option value="vip">1-on-1 VIP Coaching ($599/mo)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Tell Us About Your Fitness Goals</label>
+                <textarea id="message" rows="4" placeholder="What are your main targets (fat loss, strength, mobility, energy)?"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg" id="submitBtn">
+                <span>Send Message</span>
+                <i data-lucide="send"></i>
+              </button>
+
+              <div class="form-success-msg" id="successMsg">
+                <i data-lucide="check-circle"></i>
+                <span>Thank you! Your message has been sent. Rachel will be in touch shortly.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#FF5722"/>
+              </svg>
+            </span>
+            <span class="logo-text text-white">strive</span>
+          </a>
+          <p class="footer-tagline">
+            Evidence-based fitness, strength, and nutrition coaching tailored for busy individuals.
+          </p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+            <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-nav-grid">
+          <div class="footer-col">
+            <h4>PAGES</h4>
+            <ul>
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#method">Method</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>PROGRAMS</h4>
+            <ul>
+              <li><a href="#pricing">Online Coaching</a></li>
+              <li><a href="#pricing">Hybrid Training</a></li>
+              <li><a href="#pricing">1-on-1 VIP</a></li>
+              <li><a href="#pricing">Nutrition Plan</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>LEGAL</h4>
+            <ul>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Disclaimer</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Strive Fitness Performance. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
