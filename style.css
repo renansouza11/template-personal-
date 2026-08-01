@@ -1489,3 +1489,45 @@ img {
   .footer-top { grid-template-columns: 1fr; gap: 40px; }
   .footer-nav-grid { grid-template-columns: 1fr; gap: 24px; }
 }
+
+/* CONTACT VISUAL */
+.contact-image-card {
+  position: relative;
+  min-height: 220px;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.contact-image-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(17, 19, 21, 0.06) 30%, rgba(17, 19, 21, 0.82) 100%);
+}
+
+.contact-image-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.7s ease;
+}
+
+.contact-image-card:hover img {
+  transform: scale(1.05);
+}
+
+.contact-image-card span {
+  position: absolute;
+  z-index: 1;
+  left: 24px;
+  right: 24px;
+  bottom: 22px;
+  color: var(--text-light);
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
